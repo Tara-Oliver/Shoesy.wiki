@@ -31,7 +31,7 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-*has many reviews
+* has many reviews
 
 
 ## `reviews`
@@ -59,8 +59,9 @@ column name | data type | details
 `quantity` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-*has_many cart_items
-*belongs to user
+
+* has_many cart_items
+* belongs to user
 
 ## `cart_items`
 column name | data type | details
@@ -72,4 +73,5 @@ column name | data type | details
 `size` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-*belongs to cart
+
+* belongs to cart
