@@ -30,6 +30,7 @@ column name | data type | details
 `quantity` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+
 *has many reviews
 
 
@@ -43,6 +44,7 @@ column name | data type | details
 `body` | text | optional
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+
 * index on `reviewer_id`
 * index on `product_id`
 * belongs to user
