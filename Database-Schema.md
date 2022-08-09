@@ -24,7 +24,6 @@ column name | data type | details
 `name` | string | not null, indexed, unique
 `price` | float | not null, indexed, unique
 `category` | string | not null
-`size` | integer | not null
 `description` | text | not null
 `seller_id` | integer | not null, foreign key
 `quantity` | integer | not null
