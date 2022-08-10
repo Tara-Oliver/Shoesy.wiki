@@ -2,9 +2,9 @@
 * `/`
    * `Home`
 * `/sign in`
-   * SessionForm
+   * `SessionForm`
 * `/sign up`
-    * SessionForm
+    * `SessionForm`
 * `/users/:userId`
    * `UserProfile`
 * `/product/:id`
