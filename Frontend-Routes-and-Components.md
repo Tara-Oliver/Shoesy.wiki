@@ -1,9 +1,9 @@
 # Frontend Routes and Components
 * `/`
    * `Home`
-* `/sign in`
+* `/signin`
    * `SessionForm`
-* `/sign up`
+* `/signup`
     * `SessionForm`
 * `/users/:userId`
    * `UserProfile`
