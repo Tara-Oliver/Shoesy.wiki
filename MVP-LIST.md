@@ -1,4 +1,5 @@
 # MVP List
+Shoesy is a clone of online retailer Etsy, a marketplace for unique and creative goods. On Shoesy a user can create an account shop for great footwear and review products as well as buy or sell handmade/ vintage products.
 
 ### 1. Hosting on Heroku
 ### 2. New account creation, login, and guest/demo login (2 days)
