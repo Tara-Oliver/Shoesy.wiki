@@ -1,7 +1,7 @@
 Welcome to the Shoesy wiki!
 
 # Shoesy Design Documents
-## Live Link:
+Shoesy Link
 
 * [Backend Routes](https://github.com/tarao1185/Shoesy/wiki/Backend-Routes)
 * [Database Schema](https://github.com/tarao1185/Shoesy/wiki/Database-Schema)
