@@ -14,8 +14,9 @@ column name | data type | details
 * index on `username` , unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique true
-* has_many reviews
-* has_many cart_items
+* has_many product_listings
+* has many reviews
+* has many carts
 
 ## `products`
 column name | data type | details
@@ -29,27 +30,27 @@ column name | data type | details
 `quantity` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-
+* belongs to seller
 * has many reviews
+* belongs to cart
 
 
 ## `reviews`
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
-`reviewer_id` | integer | not null, indexed, foreign key
+`author_id` | integer | not null, indexed, foreign key
 `product_id` | integer | not null, indexed, foreign key
 `rating` | integer | not null
 `body` | text | optional
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-
 * index on `reviewer_id`
 * index on `product_id`
-* belongs to user
+* belongs to author
 * belongs to product
 
-## `cart`
+## `carts`
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
@@ -58,19 +59,6 @@ column name | data type | details
 `quantity` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* has many products
+* belongs to buyer
 
-* has_many cart_items
-* belongs to user
-
-## `cart_items`
-column name | data type | details
--- | -- | --
-`id` | integer | not null, primary key
-`product_id` | integer | not null, foreign key
-`buyer_id` | integer | not null, foreign key
-`quantity` | integer | not null
-`size` | integer | not null
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-
-* belongs to cart
