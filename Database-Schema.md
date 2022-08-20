@@ -17,15 +17,15 @@ column name | data type | details
 * has_many reviews
 * has_many cart_items
 
-## `product`
+## `products`
 column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
-`name` | string | not null, indexed, unique
-`price` | float | not null, indexed, unique
+`name` | text | not null, indexed
+`price` | float | not null
 `category` | string | not null
 `description` | text | not null
-`seller_id` | integer | not null, foreign key
+`seller_id` | integer | not null, foreign key, indexed
 `quantity` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
